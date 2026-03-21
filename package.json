@@ -1,0 +1,55 @@
+{
+  "name": "smart-backend-kit",
+  "version": "0.1.0",
+  "description": "CLI and modular backend toolkit for clean architecture Node.js services",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "create-smart-backend": "dist/bin/create-smart-backend.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "clean": "rm -rf dist coverage",
+    "test": "jest --coverage",
+    "check": "npm run build && npm test",
+    "prepare": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/toufiqurrahman-git/smart-backend-kit.git"
+  },
+  "keywords": [
+    "backend",
+    "cli",
+    "typescript",
+    "modular",
+    "clean-architecture"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "bugs": {
+    "url": "https://github.com/toufiqurrahman-git/smart-backend-kit/issues"
+  },
+  "homepage": "https://github.com/toufiqurrahman-git/smart-backend-kit#readme",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "express": "^4.19.2",
+    "fs-extra": "^11.2.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/fs-extra": "^11.0.4",
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.11.30",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.4.5"
+  }
+}
